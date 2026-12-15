@@ -1,0 +1,19 @@
+{
+  "name": "pr-link-marketplace",
+  "owner": {
+    "name": "IbrahimDekkush",
+    "url": "https://github.com/JashIbra"
+  },
+  "plugins": [
+    {
+      "name": "pr-link",
+      "source": "./plugins/pr-link",
+      "description": "One fixed way to hand over a pull-request link: the checks before it, a short «was → now» description, and a script that builds the GitHub compare link or refuses.",
+      "version": "1.0.0"
+    }
+  ],
+  "metadata": {
+    "description": "A Claude Code skill that builds a prefilled GitHub pull-request link only when the branch is finished and the description follows a fixed short form.",
+    "version": "1.0.0"
+  }
+}

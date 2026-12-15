@@ -1,0 +1,19 @@
+{
+  "name": "pr-link",
+  "description": "A prefilled GitHub pull-request link built one fixed way: everything pushed, the current develop merged in, the full test run green, a title like the branch's commits, a description of 1–3 «what was wrong → what it is now» points, and a script that refuses when a rule is broken.",
+  "version": "1.0.0",
+  "author": {
+    "name": "IbrahimDekkush",
+    "url": "https://github.com/JashIbra"
+  },
+  "homepage": "https://github.com/JashIbra/pr-link",
+  "keywords": [
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skill",
+    "pull-request",
+    "git",
+    "github",
+    "pr-description"
+  ]
+}
