@@ -24,6 +24,8 @@ link or refuses.
 
 Or copy `plugins/pr-link/skills/pr-link/` into `~/.claude/skills/`.
 
+If the skill is useful to you, a star on [the repository](https://github.com/JashIbra/pr-link) helps others find it.
+
 ## The remote
 
 By default the link is built for the remote named `origin`. A project that pushes only to its organisation's
