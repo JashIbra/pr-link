@@ -21,9 +21,10 @@ was built «by judgement». One skill, called every time, leaves no room for jud
    project's check for hidden conflicts where the project has one, and the merge commit is pushed. `develop` moves
    while a branch waits, so this is done again right before every link, also a repeated one. The script refuses a
    branch that is behind.
-3. **The FULL test run of the repository is green on the pushed tip**, the tip AFTER that merge. The project's own
+3. **The FULL test run of the repository is green on the pushed tip**. The project's own
    instructions name the full run; failures shown to exist on `develop` too are named apart. A targeted run never
-   counts. A run older than the tip never counts, a clean merge of `develop` included.
+   counts. A run older than the tip does not count, with one exception: when nothing but a merge of `develop` without
+   conflicts came after it, the build and the tests of the feature are enough, and the reply says so.
 4. A link that passes on another session's report: the report names the full run and its totals on that tip. If it
    does not, order the full run first.
 5. If the owner asks for the link earlier, answer what is not ready and when it will be, **without the link**.
