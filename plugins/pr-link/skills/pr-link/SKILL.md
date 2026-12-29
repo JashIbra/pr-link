@@ -29,6 +29,11 @@ was built «by judgement». One skill, called every time, leaves no room for jud
    does not, order the full run first.
 5. If the owner asks for the link earlier, answer what is not ready and when it will be, **without the link**.
 6. The description never names something that is not in the pushed branch.
+7. Where the project has an inspection (`.claude/inspection/records/`), compare the commit of the branch's last stamp
+   with the tip. New work that is not a fix came after it → that part was never inspected: hold the sitting on it before
+   the link, or, when the owner does not want one, say in the reply which part no inspector has seen.
+   Why: 2026-12-29 the live updates of a screen were written two days after the last sitting and merged unseen; a
+   missing signal in them was found by the owner by hand, and the inspector, once seated, named it at once.
 
 ## 2. The title
 
